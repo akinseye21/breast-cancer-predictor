@@ -9,8 +9,7 @@ An end-to-end machine learning project that predicts whether a breast tumour is 
 
 > **Disclaimer:** This is an educational capstone project. It is **not a medical device** and must not be used for real diagnosis or treatment decisions. Always consult a qualified clinician.
 
-**Live app:** _add your Render URL here (for example `https://breast-cancer-predictor.onrender.com`)_
-_The free Render tier sleeps when idle, so the first load can take 30 to 60 seconds._
+**Live app:** https://breast-cancer-predictor-1-w2g7.onrender.com/
 
 ---
 
